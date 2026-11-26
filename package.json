@@ -34,7 +34,8 @@
     "!templates/default/.astro",
     "!templates/default/*.lock",
     "!templates/default/package-lock.json",
-    "!templates/default/pnpm-lock.yaml"
+    "!templates/default/pnpm-lock.yaml",
+    "!NOTES.md"
   ],
   "keywords": [
     "npm-init",

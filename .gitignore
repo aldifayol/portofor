@@ -26,3 +26,6 @@ pnpm-debug.log*
 
 # tmps
 example.*
+
+# notes
+NOTES.md
